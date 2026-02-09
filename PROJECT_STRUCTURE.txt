@@ -1,0 +1,16 @@
+./CONTRIBUTING.md
+./LICENSE
+./PROJECT_OVERVIEW.md
+./PROJECT_STRUCTURE.txt
+./QUICKSTART.md
+./README.md
+./TROUBLESHOOTING.md
+./data/sample_data.txt
+./requirements.txt
+./setup.sh
+./src/app.py
+./src/document_processor.py
+./src/extractor.py
+./src/graph_store.py
+./src/vector_store.py
+./test_setup.py
