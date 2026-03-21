@@ -3,6 +3,7 @@
 **Next-Generation Retrieval: Semantic Vector Search + Knowledge Graph Reasoning**
 
 OmniGraph-RAG is a powerful retrieval-augmented generation (RAG) system that combines semantic vector search with knowledge graph reasoning. By leveraging Groq-accelerated Llama 3 and Neo4j, it extracts complex entity relationships from unstructured data to enable multi-hop logical inference—all running on a 100% free/local-first tech stack.
+Please Go through the porject once ! You will love this , recommended for juniors and devs 
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue.svg)
